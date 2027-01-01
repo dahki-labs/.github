@@ -41,7 +41,9 @@ Everyday tools, grouped by the problem they take on. The full map is on [dahki.a
 - **Markets and AI.** Market calls, and the AI industry in 3D.
 - **Watch over family.** Elder fraud and food labels.
 - **Keep growing.** Progress you can see.
-- **Small tests.** Short experiments while we learn.
+- **Dog days.** Dog playdates.
+- **Try a look.** Trying a look on real screens before a product installs it.
+- **From the paper.** Ordering what a paper used, from its DOI.
 
 ## Follow along
 
